@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japan in Numbers — 日本の統計を、ひと目で。</title>
+<meta name="description" content="日本の人口・経済・健康・教育・地域の公的統計を、出典つきでひと目で読めるサイト。オフラインで動きます。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="head-inner">
+    <p class="brand"><a href="#/">Japan in Numbers</a><span>日本の統計を、ひと目で。</span></p>
+    <nav class="nav" aria-label="ページ">
+      <a href="#/">ホーム</a>
+      <a href="#/population">人口</a>
+      <a href="#/economy">経済</a>
+      <a href="#/health">健康</a>
+      <a href="#/education">教育</a>
+      <a href="#/regions">地域</a>
+      <a href="#/sources">出典</a>
+    </nav>
+    <label class="year-pick">年を選ぶ
+      <select id="year-select" aria-label="表示する年を選ぶ">
+        <option value="2024" selected>2024年</option>
+        <option value="2023">2023年</option>
+        <option value="2022">2022年</option>
+        <option value="2021">2021年</option>
+        <option value="2020">2020年</option>
+      </select>
+    </label>
+  </div>
+</header>
+<main id="view" class="page"></main>
+<footer class="site-foot">
+  <p>Japan in Numbers — 日本の統計を、ひと目で。数字はすべて公表資料から取り、出典は各ページと出典ページに書いています。このサイトは静的なファイルだけで動き、ネットワークにはつなぎません。</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
