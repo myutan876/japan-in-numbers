@@ -1,8 +1,8 @@
 # Japan in Numbers — 日本の統計を、ひと目で。
 
 [![make.fun bounty](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/myutan876/japan-in-numbers/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/myutan876/japan-in-numbers/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
 
 日本の人口・経済・健康・教育・地域の公的統計を、出典つきでひと目で読めるサイトです。
 静的なファイルだけで動き、ネットワークにはつなぎません。
